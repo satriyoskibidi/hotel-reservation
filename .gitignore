@@ -1,0 +1,13 @@
+/nbproject/private/
+/target/
+/build/
+/dist/
+*.log
+*.class
+/.mvn/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+src/main/resources/db.properties
+
